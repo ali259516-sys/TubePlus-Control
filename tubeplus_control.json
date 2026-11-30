@@ -1,7 +1,7 @@
 {
-  "app_enabled": false,
+  "app_enabled": true,
   "app_message": "",
   "silent": {},
   "banned": {},
-  "updated_at": 1796004268731
+  "updated_at": 1796004308093
 }
