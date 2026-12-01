@@ -1,7 +1,23 @@
 {
   "app_enabled": true,
   "app_message": "",
+  "trial_hours": 0,
+  "broadcast": {
+    "id": 0,
+    "title": "",
+    "message": "",
+    "url": ""
+  },
+  "update": {
+    "version_code": 0,
+    "version_name": "",
+    "url": "",
+    "notes": "",
+    "force": false
+  },
   "silent": {},
-  "banned": {},
-  "updated_at": 1796004308093
+  "banned": {
+    "4286850aaec22ee2": "تم إيقاف صلاحية هذا الجهاز — يرجى التواصل مع الدعم الفني"
+  },
+  "updated_at": 1796162655852
 }
