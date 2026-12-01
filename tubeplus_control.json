@@ -3,10 +3,10 @@
   "app_message": "",
   "trial_hours": 0,
   "broadcast": {
-    "id": 0,
-    "title": "",
-    "message": "",
-    "url": ""
+    "id": 1,
+    "title": "بحبك",
+    "message": "ياعلي",
+    "url": "https:\/\/wa.me\/963936284207"
   },
   "update": {
     "version_code": 0,
@@ -17,5 +17,5 @@
   },
   "silent": {},
   "banned": {},
-  "updated_at": 1796162745633
+  "updated_at": 1796162916753
 }
