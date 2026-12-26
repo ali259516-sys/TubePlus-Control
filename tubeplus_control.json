@@ -1,5 +1,5 @@
 {
-  "seq": 1,
+  "seq": 2,
   "app_enabled": true,
   "app_message": "",
   "trial_hours": 168,
@@ -24,6 +24,6 @@
     "88bddd793fd081ac": "PERM-LXWL-TQYG-YJLQ"
   },
   "banned": {},
-  "sig": "i8rGxDxRSQfzdPTNvfq8KlUWtvGrYrxZHDTFDI3obHDbdZEK15GOs8t67DsHP-Q8gSLGclc0rLnJ2qFNI1shQg",
-  "updated_at": 1798319915930
+  "sig": "f3a1uczrN_nqTbDMdVCkvo3ZO_6p1PlvBdK3rqPZGA_KPGnWwgYtek9q3AkRo12cHt9AbPZimCxh-6G-bQgMJw",
+  "updated_at": 1798320859288
 }
