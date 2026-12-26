@@ -1,7 +1,10 @@
 {
+  "seq": 1,
   "app_enabled": true,
   "app_message": "",
-  "trial_hours": 0,
+  "trial_hours": 168,
+  "trial_campaign_id": 0,
+  "allow_legacy_v1": true,
   "broadcast": {
     "id": 1,
     "title": "",
@@ -13,12 +16,14 @@
     "version_name": "",
     "url": "",
     "notes": "",
-    "force": false
+    "force": false,
+    "sha256": ""
   },
   "silent": {
     "4286850aaec22ee2": "PERM-S75U-ZUU4-4MCP",
     "88bddd793fd081ac": "PERM-LXWL-TQYG-YJLQ"
   },
   "banned": {},
-  "updated_at": 1798311271790
+  "sig": "i8rGxDxRSQfzdPTNvfq8KlUWtvGrYrxZHDTFDI3obHDbdZEK15GOs8t67DsHP-Q8gSLGclc0rLnJ2qFNI1shQg",
+  "updated_at": 1798319915930
 }
