@@ -1,5 +1,5 @@
 {
-  "seq": 2,
+  "seq": 3,
   "app_enabled": true,
   "app_message": "",
   "trial_hours": 168,
@@ -21,9 +21,10 @@
   },
   "silent": {
     "4286850aaec22ee2": "PERM-S75U-ZUU4-4MCP",
-    "88bddd793fd081ac": "PERM-LXWL-TQYG-YJLQ"
+    "88bddd793fd081ac": "PERM-LXWL-TQYG-YJLQ",
+    "557dbe52e8c2c715": "TP2-PERM-npqvONgDf5LN9KDZNz8atReS11XW3CXFk54cf11HShka7ttiGgQXKWy38Bw4GOeUfse96irhW5be12JpOyMbDA"
   },
   "banned": {},
-  "sig": "f3a1uczrN_nqTbDMdVCkvo3ZO_6p1PlvBdK3rqPZGA_KPGnWwgYtek9q3AkRo12cHt9AbPZimCxh-6G-bQgMJw",
-  "updated_at": 1798320859288
+  "sig": "bO8NFm15EtuAp1BM4wCr6fZKP0Vwhz6NXaWq9M0D-4TPdqZ45vojyXfulrJTnt250sCwmiTLutYDMbypGgrbGw",
+  "updated_at": 1798819007401
 }
